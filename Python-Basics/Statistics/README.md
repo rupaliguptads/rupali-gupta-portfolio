@@ -39,7 +39,7 @@ Learning Objectives
 
 Repository Structure
 
-Statistics
+Statistics/
 ├── README.md
 ├── 01_introduction_to_statistics.py
 ├── 02_mean_median_mode.py
