@@ -1,21 +1,21 @@
-NLP Sentiment Analysis
+# NLP Sentiment Analysis
 
-Project Overview
+## Project Overview
 
 This project uses Natural Language Processing (NLP) and Machine Learning to classify movie reviews as Positive or Negative.
 
-Dataset
+## Dataset
 
 - Dataset: IMDB Movie Reviews
 - Total Reviews: 50,000
 - Columns: Review, Sentiment
 
-Models Used
+## Models Used
 
 - Logistic Regression
 - Multinomial Naive Bayes
 
-Tools and Libraries
+## Tools and Libraries
 
 - Python
 - Pandas
@@ -23,15 +23,15 @@ Tools and Libraries
 - NLTK
 - TF-IDF Vectorization
 
-Model Performance
+## Model Performance
 
 - Logistic Regression Accuracy: 88.56%
 - Naive Bayes Accuracy: 85.10%
 
-Prediction Example
+## Prediction Example
 
 The model predicts whether a new movie review expresses positive or negative sentiment.
 
-Project Goal
+## Project Goal
 
 To understand text preprocessing, feature extraction, model training, evaluation, and sentiment prediction using NLP.
