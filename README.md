@@ -87,3 +87,27 @@ This repository is continuously updated as I learn new concepts and build projec
 ## 🤝 Connect With Me
 
 GitHub: [@rupaliguptads](https://github.com/rupaliguptads)
+
+🚀 My Projects
+
+1. Credit Card Fraud Detection
+
+"View Project on GitHub" (https://github.com/rupaliguptads/rupali-gupta-portfolio/tree/main/Credit-Card-Fraud-Detection)
+
+2. Customer Churn Prediction
+
+"View Project on GitHub" (https://github.com/rupaliguptads/rupali-gupta-portfolio/tree/main/Customer-Churn-Prediction)
+
+3. NLP Sentiment Analysis
+
+"View Project on GitHub" (https://github.com/rupaliguptads/rupali-gupta-portfolio/tree/main/NLP-Sentiment-Analysis)
+
+4. Crime Data Analysis
+
+"View Project on GitHub" (https://github.com/rupaliguptads/Crime-Data-Analysis)
+
+5. Sales Data Analysis
+
+"View Project on GitHub" (https://github.com/rupaliguptads/Sales-Data-Analysis)
+
+#DataAnalytics #Python #MachineLearning #DataScience #NLP #GitHub #Portfolio
